@@ -30,12 +30,12 @@
       },
       {
         "data": "2026-12-15",
-        "marcados": 41,
-        "livres": 0,
+        "marcados": 42,
+        "livres": 3,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
-        "total_slots": 41
+        "total_slots": 45
       },
       {
         "data": "2026-12-21",
@@ -75,12 +75,12 @@
       },
       {
         "data": "2027-01-12",
-        "marcados": 47,
+        "marcados": 48,
         "livres": 0,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
-        "total_slots": 47
+        "total_slots": 48
       },
       {
         "data": "2027-01-13",
@@ -111,21 +111,30 @@
       },
       {
         "data": "2027-01-26",
-        "marcados": 30,
+        "marcados": 33,
         "livres": 0,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
-        "total_slots": 30
+        "total_slots": 33
+      },
+      {
+        "data": "2027-01-27",
+        "marcados": 1,
+        "livres": 0,
+        "feriado": 0,
+        "bloqueio_outros": 0,
+        "reservado": 0,
+        "total_slots": 1
       },
       {
         "data": "2027-02-02",
-        "marcados": 26,
+        "marcados": 28,
         "livres": 0,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
-        "total_slots": 26
+        "total_slots": 28
       },
       {
         "data": "2027-02-09",
@@ -147,21 +156,21 @@
       },
       {
         "data": "2027-02-16",
-        "marcados": 33,
+        "marcados": 35,
         "livres": 0,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
-        "total_slots": 33
+        "total_slots": 35
       },
       {
         "data": "2027-02-23",
-        "marcados": 27,
+        "marcados": 31,
         "livres": 0,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
-        "total_slots": 27
+        "total_slots": 31
       },
       {
         "data": "2027-03-02",
@@ -174,24 +183,6 @@
       },
       {
         "data": "2027-03-09",
-        "marcados": 22,
-        "livres": 0,
-        "feriado": 0,
-        "bloqueio_outros": 0,
-        "reservado": 0,
-        "total_slots": 22
-      },
-      {
-        "data": "2027-03-16",
-        "marcados": 20,
-        "livres": 0,
-        "feriado": 0,
-        "bloqueio_outros": 0,
-        "reservado": 0,
-        "total_slots": 20
-      },
-      {
-        "data": "2027-03-23",
         "marcados": 23,
         "livres": 0,
         "feriado": 0,
@@ -200,22 +191,40 @@
         "total_slots": 23
       },
       {
-        "data": "2027-03-30",
-        "marcados": 16,
+        "data": "2027-03-16",
+        "marcados": 22,
         "livres": 0,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
-        "total_slots": 16
+        "total_slots": 22
+      },
+      {
+        "data": "2027-03-23",
+        "marcados": 24,
+        "livres": 0,
+        "feriado": 0,
+        "bloqueio_outros": 0,
+        "reservado": 0,
+        "total_slots": 24
+      },
+      {
+        "data": "2027-03-30",
+        "marcados": 21,
+        "livres": 0,
+        "feriado": 0,
+        "bloqueio_outros": 0,
+        "reservado": 0,
+        "total_slots": 21
       },
       {
         "data": "2027-04-06",
-        "marcados": 17,
+        "marcados": 18,
         "livres": 0,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
-        "total_slots": 17
+        "total_slots": 18
       },
       {
         "data": "2027-04-13",
@@ -237,12 +246,12 @@
       },
       {
         "data": "2027-04-27",
-        "marcados": 13,
+        "marcados": 17,
         "livres": 0,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
-        "total_slots": 13
+        "total_slots": 17
       },
       {
         "data": "2027-05-04",
@@ -255,8 +264,8 @@
       },
       {
         "data": "2027-05-11",
-        "marcados": 13,
-        "livres": 3,
+        "marcados": 14,
+        "livres": 2,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
@@ -264,8 +273,8 @@
       },
       {
         "data": "2027-05-18",
-        "marcados": 8,
-        "livres": 4,
+        "marcados": 10,
+        "livres": 2,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
@@ -273,8 +282,8 @@
       },
       {
         "data": "2027-05-25",
-        "marcados": 4,
-        "livres": 9,
+        "marcados": 8,
+        "livres": 5,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
@@ -282,8 +291,8 @@
       },
       {
         "data": "2027-06-01",
-        "marcados": 0,
-        "livres": 12,
+        "marcados": 2,
+        "livres": 10,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
@@ -291,17 +300,17 @@
       },
       {
         "data": "2027-06-08",
-        "marcados": 10,
-        "livres": 4,
+        "marcados": 12,
+        "livres": 3,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
-        "total_slots": 14
+        "total_slots": 15
       },
       {
         "data": "2027-06-15",
-        "marcados": 7,
-        "livres": 6,
+        "marcados": 13,
+        "livres": 0,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
@@ -309,8 +318,8 @@
       },
       {
         "data": "2027-06-22",
-        "marcados": 6,
-        "livres": 6,
+        "marcados": 9,
+        "livres": 3,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
@@ -318,57 +327,111 @@
       },
       {
         "data": "2027-06-29",
-        "marcados": 14,
+        "marcados": 15,
         "livres": 0,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
-        "total_slots": 14
+        "total_slots": 15
+      },
+      {
+        "data": "2027-07-06",
+        "marcados": 1,
+        "livres": 5,
+        "feriado": 0,
+        "bloqueio_outros": 0,
+        "reservado": 0,
+        "total_slots": 6
       },
       {
         "data": "2027-07-13",
         "marcados": 3,
-        "livres": 0,
+        "livres": 6,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
-        "total_slots": 3
+        "total_slots": 9
+      },
+      {
+        "data": "2027-07-20",
+        "marcados": 0,
+        "livres": 6,
+        "feriado": 0,
+        "bloqueio_outros": 0,
+        "reservado": 0,
+        "total_slots": 6
       },
       {
         "data": "2027-07-27",
-        "marcados": 3,
-        "livres": 0,
+        "marcados": 5,
+        "livres": 4,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
-        "total_slots": 3
+        "total_slots": 9
+      },
+      {
+        "data": "2027-08-03",
+        "marcados": 0,
+        "livres": 6,
+        "feriado": 0,
+        "bloqueio_outros": 0,
+        "reservado": 0,
+        "total_slots": 6
+      },
+      {
+        "data": "2027-08-10",
+        "marcados": 0,
+        "livres": 6,
+        "feriado": 0,
+        "bloqueio_outros": 0,
+        "reservado": 0,
+        "total_slots": 6
+      },
+      {
+        "data": "2027-08-17",
+        "marcados": 0,
+        "livres": 6,
+        "feriado": 0,
+        "bloqueio_outros": 0,
+        "reservado": 0,
+        "total_slots": 6
       },
       {
         "data": "2027-08-24",
         "marcados": 2,
+        "livres": 6,
+        "feriado": 0,
+        "bloqueio_outros": 0,
+        "reservado": 0,
+        "total_slots": 8
+      },
+      {
+        "data": "2027-08-31",
+        "marcados": 1,
+        "livres": 5,
+        "feriado": 0,
+        "bloqueio_outros": 0,
+        "reservado": 0,
+        "total_slots": 6
+      },
+      {
+        "data": "2027-09-14",
+        "marcados": 4,
         "livres": 0,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
-        "total_slots": 2
+        "total_slots": 4
       },
       {
-        "data": "2027-09-14",
+        "data": "2027-09-21",
         "marcados": 2,
         "livres": 0,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
         "total_slots": 2
-      },
-      {
-        "data": "2027-09-21",
-        "marcados": 1,
-        "livres": 0,
-        "feriado": 0,
-        "bloqueio_outros": 0,
-        "reservado": 0,
-        "total_slots": 1
       },
       {
         "data": "2027-10-19",
@@ -389,13 +452,22 @@
         "total_slots": 3
       },
       {
-        "data": "2027-12-14",
-        "marcados": 2,
+        "data": "2027-11-30",
+        "marcados": 1,
         "livres": 0,
         "feriado": 0,
         "bloqueio_outros": 0,
         "reservado": 0,
-        "total_slots": 2
+        "total_slots": 1
+      },
+      {
+        "data": "2027-12-14",
+        "marcados": 3,
+        "livres": 0,
+        "feriado": 0,
+        "bloqueio_outros": 0,
+        "reservado": 0,
+        "total_slots": 3
       },
       {
         "data": "2027-12-28",
@@ -752,12 +824,6 @@
       },
       {
         "data": "2026-12-15",
-        "hora": "13:05",
-        "prontuario": "8438095",
-        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
-      },
-      {
-        "data": "2026-12-15",
         "hora": "13:10",
         "prontuario": "46977351",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
@@ -788,8 +854,14 @@
       },
       {
         "data": "2026-12-15",
-        "hora": "14:20",
-        "prontuario": "7234248",
+        "hora": "14:12",
+        "prontuario": "5284260",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2026-12-15",
+        "hora": "14:34",
+        "prontuario": "46906095",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -812,8 +884,8 @@
       },
       {
         "data": "2026-12-15",
-        "hora": "15:40",
-        "prontuario": "7871296",
+        "hora": "15:32",
+        "prontuario": "46339941",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -824,14 +896,14 @@
       },
       {
         "data": "2026-12-15",
-        "hora": "16:00",
-        "prontuario": "46872321",
+        "hora": "16:20",
+        "prontuario": "45874278",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
         "data": "2026-12-15",
         "hora": "16:20",
-        "prontuario": "45874278",
+        "prontuario": "46549606",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -848,8 +920,14 @@
       },
       {
         "data": "2026-12-15",
-        "hora": "16:47",
-        "prontuario": "46840682",
+        "hora": "17:07",
+        "prontuario": "5473434",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2026-12-15",
+        "hora": "17:10",
+        "prontuario": "45472396",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -1580,6 +1658,12 @@
       },
       {
         "data": "2027-01-12",
+        "hora": "16:22",
+        "prontuario": "46549606",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-01-12",
         "hora": "16:40",
         "prontuario": "46169231",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
@@ -1797,6 +1881,12 @@
       {
         "data": "2027-01-26",
         "hora": "13:00",
+        "prontuario": "45772852",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-01-26",
+        "hora": "13:00",
         "prontuario": "46708665",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
@@ -1846,6 +1936,12 @@
         "data": "2027-01-26",
         "hora": "13:03",
         "prontuario": "5690656",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-01-26",
+        "hora": "13:11",
+        "prontuario": "45472396",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -1928,6 +2024,12 @@
       },
       {
         "data": "2027-01-26",
+        "hora": "15:21",
+        "prontuario": "7484306",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-01-26",
         "hora": "15:40",
         "prontuario": "46376323",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
@@ -1960,6 +2062,12 @@
         "data": "2027-01-26",
         "hora": "18:15",
         "prontuario": "10195246",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-01-27",
+        "hora": "13:00",
+        "prontuario": "45772852",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -2031,7 +2139,19 @@
       {
         "data": "2027-02-02",
         "hora": "13:00",
+        "prontuario": "46979431",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-02-02",
+        "hora": "13:00",
         "prontuario": "46796645",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-02-02",
+        "hora": "13:00",
+        "prontuario": "5473434",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -2336,6 +2456,12 @@
       },
       {
         "data": "2027-02-16",
+        "hora": "16:24",
+        "prontuario": "46549606",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-02-16",
         "hora": "16:40",
         "prontuario": "46733945",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
@@ -2344,6 +2470,12 @@
         "data": "2027-02-16",
         "hora": "17:19",
         "prontuario": "7217953",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-02-16",
+        "hora": "17:57",
+        "prontuario": "46906095",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -2397,6 +2529,12 @@
       {
         "data": "2027-02-23",
         "hora": "13:00",
+        "prontuario": "46977351",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-02-23",
+        "hora": "13:00",
         "prontuario": "10310571",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
@@ -2416,6 +2554,18 @@
         "data": "2027-02-23",
         "hora": "13:00",
         "prontuario": "6282594",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-02-23",
+        "hora": "13:00",
+        "prontuario": "46090106",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-02-23",
+        "hora": "13:15",
+        "prontuario": "46764239",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -2470,6 +2620,12 @@
         "data": "2027-02-23",
         "hora": "15:20",
         "prontuario": "46315594",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-02-23",
+        "hora": "15:23",
+        "prontuario": "7484306",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -2708,6 +2864,12 @@
       },
       {
         "data": "2027-03-09",
+        "hora": "13:08",
+        "prontuario": "46939229",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-03-09",
         "hora": "13:20",
         "prontuario": "46662417",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
@@ -2883,6 +3045,12 @@
       {
         "data": "2027-03-16",
         "hora": "14:40",
+        "prontuario": "46525234",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-03-16",
+        "hora": "14:40",
         "prontuario": "4402962",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
@@ -2902,6 +3070,12 @@
         "data": "2027-03-16",
         "hora": "15:40",
         "prontuario": "46297057",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-03-16",
+        "hora": "15:44",
+        "prontuario": "46079570",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -2968,6 +3142,12 @@
         "data": "2027-03-23",
         "hora": "13:00",
         "prontuario": "46255840",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-03-23",
+        "hora": "13:00",
+        "prontuario": "10374452",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -3087,7 +3267,31 @@
       {
         "data": "2027-03-30",
         "hora": "13:00",
+        "prontuario": "45842697",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-03-30",
+        "hora": "13:00",
+        "prontuario": "46977351",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-03-30",
+        "hora": "13:00",
+        "prontuario": "46281101",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-03-30",
+        "hora": "13:00",
         "prontuario": "8062556",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-03-30",
+        "hora": "13:00",
+        "prontuario": "46770673",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -3152,6 +3356,12 @@
       },
       {
         "data": "2027-03-30",
+        "hora": "16:25",
+        "prontuario": "46549606",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-03-30",
         "hora": "16:40",
         "prontuario": "46960126",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
@@ -3196,6 +3406,12 @@
         "data": "2027-04-06",
         "hora": "13:40",
         "prontuario": "46752051",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-04-06",
+        "hora": "13:53",
+        "prontuario": "46613824",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -3428,6 +3644,12 @@
       },
       {
         "data": "2027-04-27",
+        "hora": "13:21",
+        "prontuario": "46245999",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-04-27",
         "hora": "13:40",
         "prontuario": "46839122",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
@@ -3464,6 +3686,12 @@
       },
       {
         "data": "2027-04-27",
+        "hora": "15:24",
+        "prontuario": "7484306",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-04-27",
         "hora": "15:40",
         "prontuario": "47068028",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
@@ -3478,6 +3706,18 @@
         "data": "2027-04-27",
         "hora": "16:20",
         "prontuario": "46939229",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-04-27",
+        "hora": "16:26",
+        "prontuario": "46600367",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-04-27",
+        "hora": "16:26",
+        "prontuario": "46549606",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -3631,6 +3871,12 @@
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
+        "data": "2027-05-11",
+        "hora": "16:40",
+        "prontuario": "45874278",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
         "data": "2027-05-18",
         "hora": "13:00",
         "prontuario": "46383873",
@@ -3679,6 +3925,18 @@
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
+        "data": "2027-05-18",
+        "hora": "16:20",
+        "prontuario": "46613865",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-05-18",
+        "hora": "16:40",
+        "prontuario": "47043930",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
         "data": "2027-05-25",
         "hora": "13:00",
         "prontuario": "47055348",
@@ -3692,6 +3950,12 @@
       },
       {
         "data": "2027-05-25",
+        "hora": "13:20",
+        "prontuario": "46604468",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-05-25",
         "hora": "13:40",
         "prontuario": "46283602",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
@@ -3700,6 +3964,36 @@
         "data": "2027-05-25",
         "hora": "14:40",
         "prontuario": "46992087",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-05-25",
+        "hora": "15:00",
+        "prontuario": "46549606",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-05-25",
+        "hora": "15:20",
+        "prontuario": "46090106",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-05-25",
+        "hora": "16:20",
+        "prontuario": "46549598",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-06-01",
+        "hora": "15:00",
+        "prontuario": "46758637",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-06-01",
+        "hora": "15:20",
+        "prontuario": "46770673",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -3718,6 +4012,12 @@
         "data": "2027-06-08",
         "hora": "13:00",
         "prontuario": "46640645",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-06-08",
+        "hora": "13:10",
+        "prontuario": "46939229",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -3748,6 +4048,12 @@
         "data": "2027-06-08",
         "hora": "15:20",
         "prontuario": "46851630",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-06-08",
+        "hora": "15:40",
+        "prontuario": "7339179",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -3794,14 +4100,50 @@
       },
       {
         "data": "2027-06-15",
+        "hora": "14:20",
+        "prontuario": "46099909",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-06-15",
+        "hora": "14:40",
+        "prontuario": "46339941",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-06-15",
         "hora": "15:00",
         "prontuario": "10397420",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
         "data": "2027-06-15",
+        "hora": "15:20",
+        "prontuario": "45413986",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-06-15",
         "hora": "15:40",
         "prontuario": "4402962",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-06-15",
+        "hora": "16:00",
+        "prontuario": "46281101",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-06-15",
+        "hora": "16:20",
+        "prontuario": "8269276",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-06-15",
+        "hora": "16:40",
+        "prontuario": "46079570",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -3812,8 +4154,26 @@
       },
       {
         "data": "2027-06-22",
+        "hora": "13:20",
+        "prontuario": "46288643",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-06-22",
+        "hora": "13:40",
+        "prontuario": "2530293",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-06-22",
         "hora": "14:00",
         "prontuario": "6650741",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-06-22",
+        "hora": "14:20",
+        "prontuario": "46525234",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -3850,6 +4210,12 @@
         "data": "2027-06-29",
         "hora": "13:00",
         "prontuario": "3837424",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-06-29",
+        "hora": "13:00",
+        "prontuario": "45842697",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -3925,6 +4291,12 @@
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
+        "data": "2027-07-06",
+        "hora": "15:00",
+        "prontuario": "10374452",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
         "data": "2027-07-13",
         "hora": "12:50",
         "prontuario": "45460821",
@@ -3961,6 +4333,18 @@
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
+        "data": "2027-07-27",
+        "hora": "15:40",
+        "prontuario": "46613824",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-07-27",
+        "hora": "16:40",
+        "prontuario": "46245999",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
         "data": "2027-08-24",
         "hora": "14:29",
         "prontuario": "46726907",
@@ -3973,6 +4357,12 @@
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
+        "data": "2027-08-31",
+        "hora": "16:40",
+        "prontuario": "46079570",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
         "data": "2027-09-14",
         "hora": "13:00",
         "prontuario": "46626644",
@@ -3982,6 +4372,24 @@
         "data": "2027-09-14",
         "hora": "13:00",
         "prontuario": "46873451",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-09-14",
+        "hora": "13:12",
+        "prontuario": "46939229",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-09-14",
+        "hora": "15:00",
+        "prontuario": "46770673",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
+        "data": "2027-09-21",
+        "hora": "13:01",
+        "prontuario": "45842697",
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
@@ -4033,6 +4441,12 @@
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
+        "data": "2027-11-30",
+        "hora": "13:00",
+        "prontuario": "10374452",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
         "data": "2027-12-14",
         "hora": "13:00",
         "prontuario": "46873451",
@@ -4045,6 +4459,12 @@
         "medico": "MARCO ANTONIO SANTOS SILVEIRA"
       },
       {
+        "data": "2027-12-14",
+        "hora": "15:00",
+        "prontuario": "46770673",
+        "medico": "MARCO ANTONIO SANTOS SILVEIRA"
+      },
+      {
         "data": "2027-12-28",
         "hora": "13:43",
         "prontuario": "6650741",
@@ -4053,11 +4473,11 @@
     ]
   },
   "meta": {
-    "fileName": "AGDA_3963483415468783246.csv",
-    "importedAt": "2026-12-12T10:47:11.347Z",
-    "totalRows": 661,
-    "totalMarcados": 607,
-    "totalDias": 45,
+    "fileName": "AGDA_3639230125496836284.csv",
+    "importedAt": "2026-12-16T19:22:01.833Z",
+    "totalRows": 753,
+    "totalMarcados": 665,
+    "totalDias": 53,
     "isDefault": false,
     "source": "local"
   },
